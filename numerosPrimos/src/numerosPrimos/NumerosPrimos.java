@@ -4,7 +4,7 @@ public class NumerosPrimos {
 
 	public static void main(String[] args) {
 		Scanner scanner = new Scanner(System.in); //Cria o objeto Scanner para ler a entrada do usuário
-		System.out.print("Digite um número inteiro positivo (limite superior 100000): "); //usuario digita um numero
+		System.out.println("Digite um número inteiro positivo (limite superior 1'000'000): "); //usuario digita um numero
 		int limite = 0;
         if (scanner.hasNextInt()) {
             limite = scanner.nextInt();
